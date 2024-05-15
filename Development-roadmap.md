@@ -2,12 +2,12 @@
 
 ```mermaid
 flowchart LR
-    A[Step 1: Basic Auth, Registration, JWT] --> B[Step 2: CRUD for Exercise]
-    B --> C[Step 3: Admin Exercise Management]
-    C --> D[Step 4: Workout Functionality]
-    D --> E[Step 4.1: Frontend]
-    E --> F[Step 5: Statistic]
-    F --> G[Step 6: Do everything else]
+    A(Step 1: Basic Auth, Registration, JWT) --> B(Step 2: CRUD for Exercise);
+    B --> C(Step 3: Admin Exercise Management);
+    C --> D(Step 4: Workout Functionality);
+    D --> E(Step 4.1: Frontend);
+    E --> F(Step 5: Statistic);
+    F --> G(Step 6: Do everything else);
 ```
 
 # Roadmap
