@@ -1,4 +1,4 @@
-# ERD
+# Diagram
 
 ```mermaid
 erDiagram
@@ -101,7 +101,7 @@ erDiagram
 
 ![alt text](image.png)
 
-# RAW dbdiagram.io
+# RAW from dbdiagram.io
 ```
 // Use DBML to define your database structure
 // Docs: https://dbml.dbdiagram.io/docs
