@@ -99,8 +99,6 @@ erDiagram
 
 ```
 
-![alt text](image.png)
-
 # RAW from dbdiagram.io
 ```
 // Use DBML to define your database structure
