@@ -1,3 +1,9 @@
+# What is already done
+- [x] Setup plain project
+- [x] Setup docker and docker compose
+- [x] Setup CI pipeline
+- [ ] Make basic API auth
+
 # Diagram
 
 ```mermaid
