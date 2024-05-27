@@ -2,7 +2,10 @@
 - [x] Setup plain project
 - [x] Setup docker and docker compose
 - [x] Setup CI pipeline
-- [ ] Make basic API auth
+- [x] Make basic API auth
+- [ ] Exercise CRUD
+
+
 
 # Diagram
 
