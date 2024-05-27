@@ -84,7 +84,7 @@ erDiagram
         created_at timestamp
     }
 
-    users ||--o| workouts : "user_id"
+    workouts ||--o| users : "user_id"
     exercise ||--o| users : "user_id"
     exercise_notes ||--o| users : "user_id"
     exercise_notes ||--o| exercise : "exercise_id"
