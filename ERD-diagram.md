@@ -11,14 +11,6 @@ erDiagram
         updated_at timestamp
         created_at timestamp
     }
-    admin_users {
-        id uuid
-        email varchar
-        password varbinary
-        roles array
-        updated_at timestamp
-        created_at timestamp
-    }
     exercise {
         id uuid
         user_id uuid
@@ -29,22 +21,6 @@ erDiagram
         instructions text
         muscle_primary varchar
         muscle_secondary array
-        updated_at timestamp
-        created_at timestamp
-    }
-    exercise_ratings {
-        id uuid
-        user_id uuid
-        exercise_id uuid
-        rate enum
-        updated_at timestamp
-        created_at timestamp
-    }
-    exercise_notes {
-        id uuid
-        user_id uuid
-        exercise_id uuid
-        body text
         updated_at timestamp
         created_at timestamp
     }
@@ -70,32 +46,13 @@ erDiagram
         updated_at timestamp
         created_at timestamp
     }
-    workout_tags {
-        id uuid
-        user_id uuid
-        title varchar
-        color varchar
-        updated_at timestamp
-        created_at timestamp
-    }
-    workout_tags_workout {
-        workout_id uuid
-        tag_id uuid
-        created_at timestamp
-    }
 
     workouts ||--o| users : "user_id"
     exercise ||--o| users : "user_id"
-    exercise_notes ||--o| users : "user_id"
-    exercise_notes ||--o| exercise : "exercise_id"
-    exercise_ratings ||--o| users : "user_id"
-    exercise_ratings ||--o| exercise : "exercise_id"
     exercise_sets ||--o| users : "user_id"
     exercise_sets ||--o| exercise : "exercise_id"
     exercise_sets ||--o| workouts : "workout_id"
-    workout_tags ||--o| users : "user_id"
-    workout_tags_workout ||--o| workouts : "workout_id"
-    workout_tags_workout ||--o| workout_tags : "tag_id"
+  
 
 ```
 
